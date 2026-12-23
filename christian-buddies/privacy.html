@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Privacy Policy &ndash; Christian Buddies</title>
+<meta name="description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising, no crash reporting, and no permissions asked. Everything stays on your device.">
+<meta name="theme-color" content="#B87333">
+<link rel="canonical" href="https://numberbuddies.github.io/christian-buddies/privacy.html">
+<link rel="icon" href="icon.png" sizes="512x512">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Christian Buddies">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Privacy Policy &ndash; Christian Buddies">
+<meta property="og:description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising, no crash reporting, and no permissions asked. Everything stays on your device.">
+<meta property="og:url" content="https://numberbuddies.github.io/christian-buddies/privacy.html">
+<meta property="og:image" content="https://numberbuddies.github.io/christian-buddies/shots/menu-1600.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="The Christian Buddies home page: a storybook of illustrated Bible story plates">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{
+  font-family:'Fredoka';src:url('fredoka.woff2') format('woff2-variations');
+  font-weight:300 700;font-display:swap;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#FFF4DC; --page:#FFFBF2; --wood:#B87333; --bark:#8A5524;
+  --ink:#2A1F14;   --mid:#5A4632;  --sky:#A3D5F7;  --deep:#2E6E9E;
+  --brass:#C9A862; --leaf:#5DAA3E; --rose:#E8736A;
+  --r:18px; --rl:26px;
+  --shadow:0 6px 24px rgba(42,31,20,.10);
+  --shadow-lg:0 18px 52px rgba(42,31,20,.18);
+  --ring:0 0 0 4px rgba(184,115,51,.28);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);background:var(--cream);line-height:1.65;
+  -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:'Fredoka',Fredoka,system-ui,sans-serif;font-variation-settings:'wght' 600;line-height:1.15}
+a{color:var(--bark)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:none;box-shadow:var(--ring);border-radius:8px}
+img{display:block;max-width:100%;height:auto}
+
+/* ---- nav: links stay visible on a phone, they just wrap ---- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,251,242,.92);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:2px solid var(--brass);padding:10px max(16px,4vw)}
+.nav-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand b{font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 600;font-size:1.12rem;letter-spacing:.1px}
+.nav ul{margin-left:auto;display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+.nav ul a{display:block;padding:7px 13px;border-radius:999px;text-decoration:none;
+  font-weight:650;font-size:.92rem;color:var(--mid)}
+.nav ul a:hover{background:rgba(184,115,51,.1);color:var(--bark)}
+
+/* ---- shell ---- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+.narrow{max-width:760px;margin:0 auto;padding:0 max(16px,4vw)}
+section{padding:clamp(52px,7vw,92px) 0}
+.eyebrow{display:inline-block;font-weight:800;font-size:.76rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bark);background:rgba(184,115,51,.12);
+  padding:6px 14px;border-radius:999px;margin-bottom:14px}
+h2{font-size:clamp(1.65rem,3.6vw,2.5rem);margin-bottom:12px}
+h2 em{font-style:normal;color:var(--bark)}
+.lede{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--mid);max-width:62ch}
+.center{text-align:center}
+.center .lede{margin-left:auto;margin-right:auto}
+
+/* ---- hero: headline first, image after. The CTA never falls below the fold. ---- */
+.hero{background:
+   radial-gradient(1200px 520px at 50% -8%,rgba(163,213,247,.55),transparent 62%),
+   linear-gradient(176deg,#FFFBF2 0%,var(--cream) 58%,#F6E7C9 100%);
+  border-bottom:3px solid var(--brass);padding-top:clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(2.05rem,5.4vw,3.5rem);font-variation-settings:'wght' 650;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--bark)}
+.hero .lede{font-size:clamp(1.03rem,1.8vw,1.26rem);margin:0 auto 22px}
+.badges{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--page);
+  border:2px solid rgba(201,168,98,.75);border-radius:999px;padding:7px 15px;
+  font-weight:700;font-size:.87rem;box-shadow:0 2px 8px rgba(42,31,20,.05)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.store{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;
+  text-decoration:none;font-weight:700;font-size:.97rem;padding:13px 22px;border-radius:999px;
+  box-shadow:var(--shadow)}
+.store.ghost{background:transparent;color:var(--mid);border:2px solid rgba(201,168,98,.9);box-shadow:none}
+.store.ghost:hover{background:rgba(184,115,51,.08);color:var(--bark)}
+.soon{font-size:.88rem;color:var(--mid);font-weight:650;margin-bottom:26px}
+
+/* ---- the framed screenshot: a tablet bezel, drawn in CSS, not a bitmap ---- */
+.slab{background:var(--ink);padding:clamp(9px,1.1vw,15px);border-radius:clamp(16px,2vw,26px);
+  box-shadow:var(--shadow-lg);position:relative}
+.slab::after{content:'';position:absolute;right:clamp(4px,.55vw,8px);top:50%;transform:translateY(-50%);
+  width:4px;height:34px;border-radius:3px;background:rgba(255,255,255,.17)}
+.slab img{border-radius:clamp(9px,1.2vw,15px);width:100%}
+.hero .slab{max-width:1000px;margin:0 auto}
+
+/* ---- gallery ---- */
+.tiles{display:grid;gap:clamp(20px,2.6vw,34px);grid-template-columns:repeat(auto-fit,minmax(310px,1fr))}
+.tile h3{font-size:1.12rem;margin:16px 0 5px}
+.tile p{color:var(--mid);font-size:.96rem}
+
+/* ---- numbered steps ---- */
+.steps{display:grid;gap:clamp(22px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));counter-reset:s}
+.step{counter-increment:s}
+.step .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+  background:var(--bark);color:#fff;font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 600;
+  font-size:1.2rem;margin-bottom:13px}
+.step .n::before{content:counter(s)}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--mid);font-size:.97rem}
+
+/* ---- the 23 ---- */
+.list{display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));
+  list-style:none;margin-top:26px}
+.list li{background:var(--page);border:2px solid rgba(201,168,98,.5);border-radius:13px;
+  padding:11px 15px;font-weight:650;font-size:.95rem;display:flex;align-items:center;gap:9px}
+.list li .free{margin-left:auto;font-size:.68rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;color:#2F7A1E;background:rgba(93,170,62,.17);
+  padding:3px 8px;border-radius:999px;white-space:nowrap}
+.list li .num{color:var(--brass);font-variant-numeric:tabular-nums;font-size:.82rem;min-width:1.5em}
+
+/* ---- panels ---- */
+.band{background:var(--page);border-top:2px solid rgba(201,168,98,.45);
+  border-bottom:2px solid rgba(201,168,98,.45)}
+.band.dark{background:linear-gradient(170deg,#36281B,#2A1F14);color:#FBF3E4;border-color:#4a382a}
+.band.dark h2,.band.dark h3{color:#FFF4DC}
+.band.dark h2 em{color:var(--brass)}
+.band.dark .lede,.band.dark p{color:#E2D4BD}
+.band.dark .eyebrow{color:var(--brass);background:rgba(201,168,98,.16)}
+.split{display:grid;gap:clamp(26px,4vw,56px);grid-template-columns:1fr 1fr;align-items:center}
+.split.flip > :first-child{order:2}
+
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:26px}
+.card{background:var(--page);border:2px solid rgba(201,168,98,.55);border-radius:var(--r);padding:19px 21px}
+.band.dark .card{background:rgba(255,255,255,.055);border-color:rgba(201,168,98,.4)}
+.card h3{font-size:1.04rem;margin-bottom:6px}
+.card p{color:var(--mid);font-size:.94rem}
+
+/* ---- questions: real disclosure, not eight permanently open divs ---- */
+.qa{margin-top:26px;border-top:1px solid rgba(201,168,98,.5)}
+.qa details{border-bottom:1px solid rgba(201,168,98,.5)}
+.qa summary{cursor:pointer;list-style:none;padding:17px 44px 17px 2px;position:relative;
+  font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 500;font-size:1.05rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'';position:absolute;right:12px;top:calc(50% - 5px);
+  width:10px;height:10px;border-right:2.5px solid var(--bark);border-bottom:2.5px solid var(--bark);
+  transform:rotate(45deg);transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(-135deg)}
+.qa summary:hover{color:var(--bark)}
+.qa .a{padding:0 2px 19px;color:var(--mid)}
+.qa .a p + p{margin-top:10px}
+
+.note{background:var(--page);border:2px solid var(--brass);border-radius:var(--rl);
+  padding:clamp(20px,3vw,32px);box-shadow:var(--shadow)}
+
+footer{background:var(--ink);color:#D9C9AE;padding:46px 0 38px;font-size:.92rem}
+footer a{color:var(--brass)}
+footer .fin{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+footer .fin .brand b{color:#FFF4DC}
+footer .fin ul{margin-left:auto;display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+.fine{color:#9E8B70;font-size:.85rem;line-height:1.7}
+
+/* ---- prose, for the privacy page ---- */
+.prose h2{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--bark);margin:38px 0 10px}
+.prose h2:first-of-type{margin-top:26px}
+.prose p{margin-bottom:13px}
+.prose ul{margin:0 0 17px 22px}
+.prose li{margin-bottom:7px}
+
+/* Six cards on a wide screen fall 4 + 2, which reads as an afterthought.
+   Three across gives two even rows. */
+@media (min-width:1000px){ .band.dark .cards{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:900px){
+  .split{grid-template-columns:1fr}
+  .split.flip > :first-child{order:0}
+}
+@media (max-width:620px){
+  .nav ul{margin-left:0;width:100%;justify-content:space-between;gap:0}
+  .nav ul a{padding:6px 9px;font-size:.85rem}
+  .list{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:stretch}
+  .store{justify-content:center}
+}
+/* On a touch screen the standalone links are given a real target. This project
+   holds its app to a 64pt floor; a website is not a toddler's tablet, so the
+   bar here is Apple's own 44pt web guidance - but 18px footer links were under
+   anything defensible. Inline links inside a paragraph are left alone: padding
+   one to 44px would wreck the line it sits in. */
+@media (pointer:coarse){
+  .nav ul a{padding:12px 14px}
+  footer .fin ul a{display:inline-block;padding:12px 2px}
+  .qa summary{padding-top:21px;padding-bottom:21px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important}
+}
+@media (prefers-contrast:more){
+  :root{--mid:#3A2C1C}
+  .list li,.card,.note{border-color:var(--bark)}
+}
+</style>
+
+</head>
+<body>
+<a href="#main" style="position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99" onfocus="this.style.left='0'" onblur="this.style.left='-9999px'">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <img src="icon-180.png" width="40" height="40" alt="">
+      <b>Christian Buddies</b>
+    </a>
+    <ul><li><a href="index.html#stories">Stories</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#parents">For parents</a></li><li><a href="index.html#questions">Questions</a></li><li><a href="privacy.html" aria-current="page">Privacy</a></li></ul>
+  </div>
+</nav>
+<main id="main">
+
+<section style="padding-bottom:0">
+  <div class="narrow">
+    <span class="eyebrow">Christian Buddies</span>
+    <h1 style="font-size:clamp(1.9rem,4.4vw,2.8rem);margin-bottom:8px">Privacy Policy</h1>
+    <p style="color:var(--mid);font-weight:650;margin-bottom:26px">Last updated 23 December 2026</p>
+
+    <div class="note">
+      <h2 class="display" style="font-size:1.2rem;color:var(--ink);margin:0 0 9px">The short version</h2>
+      <p style="margin:0;color:var(--mid)">Christian Buddies collects nothing. There are no
+      accounts, no analytics, no advertising and no crash reporting, and the app sends no
+      information about you or your child anywhere. Everything it remembers is stored on
+      your own device, and deleting the app removes all of it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="narrow prose" style="padding-top:clamp(28px,4vw,44px)">
+  <h2>Information we do not collect</h2>
+  <p>We do not collect, transmit, store on any server, sell or share personal information.
+  Specifically, the app does not collect:</p>
+  <ul>
+    <li>Names, email addresses, phone numbers or any contact details</li>
+    <li>Your location, at any level of precision</li>
+    <li>Photographs, camera images or microphone audio</li>
+    <li>Device identifiers, advertising identifiers or analytics data</li>
+    <li>Usage statistics, crash reports or diagnostic information</li>
+    <li>Contacts, calendars, files or anything else held on your device</li>
+  </ul>
+  <p>We run no servers that receive data from this app, because the app sends none. There
+  is no account to create and nothing to sign in to.</p>
+
+  <h2>What the app asks your device for</h2>
+  <p>Nothing. The Android release declares no permissions at all &mdash; not camera, not
+  microphone, not location, and not even internet access. On iPhone and iPad the app
+  declares no privacy-sensitive data uses, so iOS never shows you a permission prompt,
+  because there is nothing to prompt about.</p>
+
+  <h2>What is stored on your device</h2>
+  <p>So the app can remember where your children are up to, the following is saved on the
+  device itself, in the app&rsquo;s own private storage. None of it is transmitted
+  anywhere, and we cannot see any of it:</p>
+  <ul>
+    <li>The first names a grown-up types for each child, used only to label their progress
+      on that device</li>
+    <li>Which child is currently reading</li>
+    <li>Which stories and games have been finished, and the stars earned</li>
+    <li>The colouring pictures each child has worked on</li>
+    <li>Whether the full book has been unlocked</li>
+    <li>The sound-effects level</li>
+  </ul>
+  <p>Up to four children can be set up on one device. Deleting the app removes all of it
+  from the device permanently.</p>
+
+  <h2>Children&rsquo;s privacy</h2>
+  <p>This app is made for children aged three to seven, and it is built so there is nothing
+  to collect in the first place. It complies with the Children&rsquo;s Online Privacy
+  Protection Act (COPPA) and with the Australian Privacy Act by design: there are no
+  accounts to create, no information for a child to submit, and no way for a child to
+  communicate with anyone.</p>
+  <p>There is no chat, no messaging, no user-generated content shared with anyone, no
+  social features, and no links out of the app. There is nowhere for a child to go.</p>
+
+  <h2>Advertising</h2>
+  <p>There is no advertising in this app, of any kind. No banners, no video adverts, no
+  &ldquo;watch this to continue&rdquo;, no cross-promotion. We use no ad networks, no
+  advertising identifiers, and no tracking for advertising purposes.</p>
+
+  <h2>Purchases</h2>
+  <p>Four stories are free. The rest of the book can be unlocked with a single one-off
+  payment &mdash; there is no subscription and nothing to buy inside a story.</p>
+  <p>That purchase is handled entirely by Apple&rsquo;s App Store or Google Play under
+  their own privacy policies. We never see, receive or store your payment details, your
+  billing address or your store account. The only thing recorded on your device is whether
+  the unlock has been bought.</p>
+  <p>The purchase sits behind a parental gate &mdash; a maths question a young child cannot
+  answer &mdash; so a child cannot reach it on their own.</p>
+
+  <h2>How the app works</h2>
+  <p>Every story, every spoken recording and every piece of artwork is included in the app
+  when you install it. Nothing is streamed, downloaded or fetched afterwards. Every story
+  plays with no internet connection at all.</p>
+  <p>A connection is used for exactly one purpose: making or restoring a purchase, and then
+  only to speak to Apple or Google.</p>
+
+  <h2>Third-party services</h2>
+  <p>The app contains no third-party analytics, advertising, attribution, crash-reporting,
+  remote-configuration or A/B-testing software. The only external service it can ever
+  contact is the platform&rsquo;s own app store, and only for a purchase.</p>
+  <p>This website is equally plain: it loads no third-party fonts, no scripts, no tracking
+  pixels and no cookies. Nothing on this page watches you read it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be published on this page with an updated
+  date at the top. Since the app collects nothing, we do not expect material changes.</p>
+
+  <h2>Contact us</h2>
+  <p>If you have any question about this policy or about the app, please email
+  <a href="mailto:ramez.elias2@gmail.com">ramez.elias2@gmail.com</a>. A real person reads every message.</p>
+
+  <p style="margin-top:34px"><a href="index.html">&larr; Back to Christian Buddies</a></p>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <span class="brand"><b class="display">Christian Buddies</b></span>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:ramez.elias2@gmail.com">Support</a></li>
+      </ul>
+    </div>
+    <p class="fine">
+      Bible Adventure Games for Kids &middot; made in Australia &middot;
+      &copy; 2026 Christian Buddies. All Scripture content follows the tradition of the
+      Coptic Orthodox Church. Apple, the App Store, Google Play and the Google Play logo
+      are trademarks of their respective owners, and this site is not endorsed by them.
+    </p>
+  </div>
+</footer>
+</body>
+</html>

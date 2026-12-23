@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Christian Buddies &ndash; Bible Adventure Games for Kids | Ages 3&ndash;7</title>
+<meta name="description" content="Twenty-three Bible stories for children aged 3 to 7, each read aloud with the games woven into the telling. No reading needed, no adverts, no accounts, and nothing ever leaves your device.">
+<meta name="theme-color" content="#B87333">
+<link rel="canonical" href="https://numberbuddies.github.io/christian-buddies/">
+<link rel="icon" href="icon.png" sizes="512x512">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Christian Buddies">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Christian Buddies &ndash; Bible Adventure Games for Kids | Ages 3&ndash;7">
+<meta property="og:description" content="Twenty-three Bible stories for children aged 3 to 7, each read aloud with the games woven into the telling. No reading needed, no adverts, no accounts, and nothing ever leaves your device.">
+<meta property="og:url" content="https://numberbuddies.github.io/christian-buddies/">
+<meta property="og:image" content="https://numberbuddies.github.io/christian-buddies/shots/menu-1600.webp">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="The Christian Buddies home page: a storybook of illustrated Bible story plates">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{
+  font-family:'Fredoka';src:url('fredoka.woff2') format('woff2-variations');
+  font-weight:300 700;font-display:swap;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#FFF4DC; --page:#FFFBF2; --wood:#B87333; --bark:#8A5524;
+  --ink:#2A1F14;   --mid:#5A4632;  --sky:#A3D5F7;  --deep:#2E6E9E;
+  --brass:#C9A862; --leaf:#5DAA3E; --rose:#E8736A;
+  --r:18px; --rl:26px;
+  --shadow:0 6px 24px rgba(42,31,20,.10);
+  --shadow-lg:0 18px 52px rgba(42,31,20,.18);
+  --ring:0 0 0 4px rgba(184,115,51,.28);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  color:var(--ink);background:var(--cream);line-height:1.65;
+  -webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.display{font-family:'Fredoka',Fredoka,system-ui,sans-serif;font-variation-settings:'wght' 600;line-height:1.15}
+a{color:var(--bark)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:none;box-shadow:var(--ring);border-radius:8px}
+img{display:block;max-width:100%;height:auto}
+
+/* ---- nav: links stay visible on a phone, they just wrap ---- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,251,242,.92);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-bottom:2px solid var(--brass);padding:10px max(16px,4vw)}
+.nav-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand b{font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 600;font-size:1.12rem;letter-spacing:.1px}
+.nav ul{margin-left:auto;display:flex;gap:4px;list-style:none;flex-wrap:wrap}
+.nav ul a{display:block;padding:7px 13px;border-radius:999px;text-decoration:none;
+  font-weight:650;font-size:.92rem;color:var(--mid)}
+.nav ul a:hover{background:rgba(184,115,51,.1);color:var(--bark)}
+
+/* ---- shell ---- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(16px,4vw)}
+.narrow{max-width:760px;margin:0 auto;padding:0 max(16px,4vw)}
+section{padding:clamp(52px,7vw,92px) 0}
+.eyebrow{display:inline-block;font-weight:800;font-size:.76rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--bark);background:rgba(184,115,51,.12);
+  padding:6px 14px;border-radius:999px;margin-bottom:14px}
+h2{font-size:clamp(1.65rem,3.6vw,2.5rem);margin-bottom:12px}
+h2 em{font-style:normal;color:var(--bark)}
+.lede{font-size:clamp(1rem,1.5vw,1.14rem);color:var(--mid);max-width:62ch}
+.center{text-align:center}
+.center .lede{margin-left:auto;margin-right:auto}
+
+/* ---- hero: headline first, image after. The CTA never falls below the fold. ---- */
+.hero{background:
+   radial-gradient(1200px 520px at 50% -8%,rgba(163,213,247,.55),transparent 62%),
+   linear-gradient(176deg,#FFFBF2 0%,var(--cream) 58%,#F6E7C9 100%);
+  border-bottom:3px solid var(--brass);padding-top:clamp(36px,5vw,64px)}
+.hero h1{font-size:clamp(2.05rem,5.4vw,3.5rem);font-variation-settings:'wght' 650;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--bark)}
+.hero .lede{font-size:clamp(1.03rem,1.8vw,1.26rem);margin:0 auto 22px}
+.badges{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--page);
+  border:2px solid rgba(201,168,98,.75);border-radius:999px;padding:7px 15px;
+  font-weight:700;font-size:.87rem;box-shadow:0 2px 8px rgba(42,31,20,.05)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+.store{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;
+  text-decoration:none;font-weight:700;font-size:.97rem;padding:13px 22px;border-radius:999px;
+  box-shadow:var(--shadow)}
+.store.ghost{background:transparent;color:var(--mid);border:2px solid rgba(201,168,98,.9);box-shadow:none}
+.store.ghost:hover{background:rgba(184,115,51,.08);color:var(--bark)}
+.soon{font-size:.88rem;color:var(--mid);font-weight:650;margin-bottom:26px}
+
+/* ---- the framed screenshot: a tablet bezel, drawn in CSS, not a bitmap ---- */
+.slab{background:var(--ink);padding:clamp(9px,1.1vw,15px);border-radius:clamp(16px,2vw,26px);
+  box-shadow:var(--shadow-lg);position:relative}
+.slab::after{content:'';position:absolute;right:clamp(4px,.55vw,8px);top:50%;transform:translateY(-50%);
+  width:4px;height:34px;border-radius:3px;background:rgba(255,255,255,.17)}
+.slab img{border-radius:clamp(9px,1.2vw,15px);width:100%}
+.hero .slab{max-width:1000px;margin:0 auto}
+
+/* ---- gallery ---- */
+.tiles{display:grid;gap:clamp(20px,2.6vw,34px);grid-template-columns:repeat(auto-fit,minmax(310px,1fr))}
+.tile h3{font-size:1.12rem;margin:16px 0 5px}
+.tile p{color:var(--mid);font-size:.96rem}
+
+/* ---- numbered steps ---- */
+.steps{display:grid;gap:clamp(22px,3vw,40px);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));counter-reset:s}
+.step{counter-increment:s}
+.step .n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+  background:var(--bark);color:#fff;font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 600;
+  font-size:1.2rem;margin-bottom:13px}
+.step .n::before{content:counter(s)}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--mid);font-size:.97rem}
+
+/* ---- the 23 ---- */
+.list{display:grid;gap:9px;grid-template-columns:repeat(auto-fill,minmax(216px,1fr));
+  list-style:none;margin-top:26px}
+.list li{background:var(--page);border:2px solid rgba(201,168,98,.5);border-radius:13px;
+  padding:11px 15px;font-weight:650;font-size:.95rem;display:flex;align-items:center;gap:9px}
+.list li .free{margin-left:auto;font-size:.68rem;font-weight:800;letter-spacing:.07em;
+  text-transform:uppercase;color:#2F7A1E;background:rgba(93,170,62,.17);
+  padding:3px 8px;border-radius:999px;white-space:nowrap}
+.list li .num{color:var(--brass);font-variant-numeric:tabular-nums;font-size:.82rem;min-width:1.5em}
+
+/* ---- panels ---- */
+.band{background:var(--page);border-top:2px solid rgba(201,168,98,.45);
+  border-bottom:2px solid rgba(201,168,98,.45)}
+.band.dark{background:linear-gradient(170deg,#36281B,#2A1F14);color:#FBF3E4;border-color:#4a382a}
+.band.dark h2,.band.dark h3{color:#FFF4DC}
+.band.dark h2 em{color:var(--brass)}
+.band.dark .lede,.band.dark p{color:#E2D4BD}
+.band.dark .eyebrow{color:var(--brass);background:rgba(201,168,98,.16)}
+.split{display:grid;gap:clamp(26px,4vw,56px);grid-template-columns:1fr 1fr;align-items:center}
+.split.flip > :first-child{order:2}
+
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:26px}
+.card{background:var(--page);border:2px solid rgba(201,168,98,.55);border-radius:var(--r);padding:19px 21px}
+.band.dark .card{background:rgba(255,255,255,.055);border-color:rgba(201,168,98,.4)}
+.card h3{font-size:1.04rem;margin-bottom:6px}
+.card p{color:var(--mid);font-size:.94rem}
+
+/* ---- questions: real disclosure, not eight permanently open divs ---- */
+.qa{margin-top:26px;border-top:1px solid rgba(201,168,98,.5)}
+.qa details{border-bottom:1px solid rgba(201,168,98,.5)}
+.qa summary{cursor:pointer;list-style:none;padding:17px 44px 17px 2px;position:relative;
+  font-family:'Fredoka',sans-serif;font-variation-settings:'wght' 500;font-size:1.05rem}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'';position:absolute;right:12px;top:calc(50% - 5px);
+  width:10px;height:10px;border-right:2.5px solid var(--bark);border-bottom:2.5px solid var(--bark);
+  transform:rotate(45deg);transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(-135deg)}
+.qa summary:hover{color:var(--bark)}
+.qa .a{padding:0 2px 19px;color:var(--mid)}
+.qa .a p + p{margin-top:10px}
+
+.note{background:var(--page);border:2px solid var(--brass);border-radius:var(--rl);
+  padding:clamp(20px,3vw,32px);box-shadow:var(--shadow)}
+
+footer{background:var(--ink);color:#D9C9AE;padding:46px 0 38px;font-size:.92rem}
+footer a{color:var(--brass)}
+footer .fin{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+footer .fin .brand b{color:#FFF4DC}
+footer .fin ul{margin-left:auto;display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+.fine{color:#9E8B70;font-size:.85rem;line-height:1.7}
+
+/* ---- prose, for the privacy page ---- */
+.prose h2{font-size:clamp(1.3rem,2.4vw,1.6rem);color:var(--bark);margin:38px 0 10px}
+.prose h2:first-of-type{margin-top:26px}
+.prose p{margin-bottom:13px}
+.prose ul{margin:0 0 17px 22px}
+.prose li{margin-bottom:7px}
+
+/* Six cards on a wide screen fall 4 + 2, which reads as an afterthought.
+   Three across gives two even rows. */
+@media (min-width:1000px){ .band.dark .cards{grid-template-columns:repeat(3,1fr)} }
+@media (max-width:900px){
+  .split{grid-template-columns:1fr}
+  .split.flip > :first-child{order:0}
+}
+@media (max-width:620px){
+  .nav ul{margin-left:0;width:100%;justify-content:space-between;gap:0}
+  .nav ul a{padding:6px 9px;font-size:.85rem}
+  .list{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:stretch}
+  .store{justify-content:center}
+}
+/* On a touch screen the standalone links are given a real target. This project
+   holds its app to a 64pt floor; a website is not a toddler's tablet, so the
+   bar here is Apple's own 44pt web guidance - but 18px footer links were under
+   anything defensible. Inline links inside a paragraph are left alone: padding
+   one to 44px would wreck the line it sits in. */
+@media (pointer:coarse){
+  .nav ul a{padding:12px 14px}
+  footer .fin ul a{display:inline-block;padding:12px 2px}
+  .qa summary{padding-top:21px;padding-bottom:21px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;
+    transition-duration:.001ms!important}
+}
+@media (prefers-contrast:more){
+  :root{--mid:#3A2C1C}
+  .list li,.card,.note{border-color:var(--bark)}
+}
+</style>
+<script type="application/ld+json">[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Christian Buddies",
+  "alternateName": "Christian Buddies: Bible Adventure Games for Kids",
+  "applicationCategory": "EducationalApplication",
+  "applicationSubCategory": "Children's Bible stories",
+  "operatingSystem": "iOS, Android",
+  "url": "https://numberbuddies.github.io/christian-buddies/",
+  "image": "https://numberbuddies.github.io/christian-buddies/shots/menu-1600.webp",
+  "description": "Twenty-three Bible stories for children aged 3 to 7, each told aloud and played through. No reading required, no adverts, no accounts, and nothing leaves the device.",
+  "inLanguage": "en",
+  "isFamilyFriendly": true,
+  "audience": {
+   "@type": "PeopleAudience",
+   "suggestedMinAge": 3,
+   "suggestedMaxAge": 7
+  },
+  "featureList": [
+   "23 narrated Bible stories with games woven into the telling",
+   "Every word spoken aloud - no reading required",
+   "26 colouring pictures saved per child",
+   "Up to four children on one device, each with their own progress",
+   "No timer, no losing screen, no score against the child",
+   "Works fully offline",
+   "No adverts, no analytics, no accounts, no data collection"
+  ],
+  "privacyPolicy": "https://numberbuddies.github.io/christian-buddies/privacy.html"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Does my child need to be able to read?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Every word of every story, and every instruction in every game, is spoken aloud in a warm recorded voice. A four-year-old who cannot read a single word can play the whole book on their own. There is no text a child has to read to play. That was a design rule from the first day, not something added later."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can my child lose, or get told they are wrong?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. There is no timer, no lives, no score counted against your child and no losing screen anywhere in the app. A wrong tap gets a gentle hint and another go &mdash; &ldquo;Try again!&rdquo;, never &ldquo;Wrong!&rdquo; Every story ends in a celebration with three stars, however long it took to get there."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What is free, and what costs money?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Four complete stories are free, with their colouring pictures: Noah&rsquo;s Ark, David, the Nativity and My Church. Not demos or trailers &mdash; the whole story, every game, every recording. One payment opens the remaining nineteen stories and the rest of the colouring book, permanently. There is no subscription, no coins, no energy bar, and nothing to buy inside a story. The price is set by the App Store and Google Play in your own currency."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Are there adverts?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "None at all. No banners, no video adverts, no &ldquo;watch this to continue&rdquo;, no cross-promotion of other apps, and no advertising software of any kind inside the app."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "How do I get into the grown-ups area?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Tap Grown-ups in the top corner of the home page and answer a simple sum. It is deliberately a reading-and-arithmetic task, so a small child does not wander into settings or a purchase by tapping around."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "I paid before and I am on a new device.",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Open the grown-ups area, answer the sum, and tap Restore a purchase. Use the same App Store or Google Play account you paid with. One thing to know: stars and saved colouring are kept on the device itself, not in an account, so they do not move across with the purchase. That is the trade-off for having no accounts and collecting nothing."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Does it need an internet connection?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "No. Every story, every recording and every picture is inside the app when you install it. The whole book plays on a plane, in the car, anywhere. A connection is used for exactly one thing: making or restoring a purchase."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Can more than one child use the same tablet?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Yes &mdash; up to four, each with their own name, their own stars and their own colouring. A grown-up sets them up and switches between them."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Which tradition does it follow?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Scripture, told in the tradition of the Coptic Orthodox Church. That shows in the details rather than in the words: the sign of the cross goes forehead, chest, left shoulder, right shoulder; St Mary is always given her title; the church in My Church has an icon screen, hanging lamps and no pews. Children of any Christian family can play it. Nothing in it is unfamiliar to another tradition &mdash; it is simply told from this one."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "What ages is it for?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Three to seven, and it is built around four- to six-year-olds. Younger children enjoy the stories and the colouring; older ones take the games faster and start reading the names themselves. It is designed for a tablet held sideways. It works on a phone, but a tablet is where it is meant to be."
+    }
+   }
+  ]
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Christian Buddies",
+  "url": "https://numberbuddies.github.io/christian-buddies/"
+ }
+]</script>
+</head>
+<body>
+<a href="#main" style="position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99" onfocus="this.style.left='0'" onblur="this.style.left='-9999px'">Skip to content</a>
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <img src="icon-180.png" width="40" height="40" alt="">
+      <b>Christian Buddies</b>
+    </a>
+    <ul><li><a href="index.html#stories">Stories</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#parents">For parents</a></li><li><a href="index.html#questions">Questions</a></li><li><a href="privacy.html">Privacy</a></li></ul>
+  </div>
+</nav>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap center">
+    <div class="badges">
+      <span class="badge"><span class="dot" style="background:#5DAA3E"></span>Ages 3&ndash;7</span>
+      <span class="badge"><span class="dot" style="background:#2E6E9E"></span>Every word read aloud</span>
+      <span class="badge"><span class="dot" style="background:#E8736A"></span>No adverts, ever</span>
+      <span class="badge"><span class="dot" style="background:#B87333"></span>Nothing leaves the device</span>
+    </div>
+    <h1>A Bible storybook your child <em>plays</em>, not just watches.</h1>
+    <p class="lede">Twenty-three Bible stories, each read aloud in a warm, gentle voice
+      &mdash; with the games woven into the telling. Your child doesn&rsquo;t sit through
+      a story and then get a game. They help the story happen.</p>
+    <div class="cta">
+      <a class="store" href="#how">See how it works</a>
+      <a class="store ghost" href="#stories">All 23 stories</a>
+    </div>
+    <p class="soon">Coming soon to the App Store and Google Play.</p>
+    <div class="slab"><img src="shots/menu-800.webp" srcset="shots/menu-800.webp 800w, shots/menu-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The Christian Buddies home page: an open storybook showing six illustrated Bible story plates - Creation, Noah's Ark, Abraham, Joseph, Moses and Jericho - with gold stars under the finished ones"></div>
+  </div>
+</section>
+
+<section id="see">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Inside the book</span>
+      <h2>Drawn by hand, every scene <em>built for small fingers</em></h2>
+      <p class="lede">Nothing here is stock art or a template. Every character, every
+        background and every button was drawn for this book.</p>
+    </div>
+    <div class="tiles" style="margin-top:38px">
+      <div class="tile">
+        <div class="slab"><img src="shots/church-800.webp" srcset="shots/church-800.webp 800w, shots/church-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="Inside a Coptic Orthodox church drawn for the app, with an icon screen, icons of St Mary and Jesus, hanging lamps, a censer and families standing" loading="lazy" decoding="async"></div>
+        <h3>A church a Coptic child recognises</h3>
+        <p>The icon screen, the hanging lamps, the censer, the standing congregation.
+          <em>My Church</em> was drawn from the inside of a real one.</p>
+      </div>
+      <div class="tile">
+        <div class="slab"><img src="shots/nativity-800.webp" srcset="shots/nativity-800.webp 800w, shots/nativity-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The Nativity at night: the stable with St Mary, St Joseph and the manger, angels overhead, a bright star, and shepherds and wise men approaching" loading="lazy" decoding="async"></div>
+        <h3>Scenes worth stopping on</h3>
+        <p>The stable at night, the star, the shepherds and the wise men &mdash; each
+          arriving in the story at the moment the narration names them.</p>
+      </div>
+      <div class="tile">
+        <div class="slab"><img src="shots/noah-800.webp" srcset="shots/noah-800.webp 800w, shots/noah-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The game Help the animals two by two: lions, elephants, giraffes and monkeys on a green hillside beside the finished ark" loading="lazy" decoding="async"></div>
+        <h3>Games that are the story</h3>
+        <p>Helping the animals aboard two by two <em>is</em> the Flood story. Finish
+          it and the rain starts, because that is what happens next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">How a story works</span>
+      <h2>Listen, play, <em>celebrate</em> &mdash; about five minutes</h2>
+      <p class="lede">The same shape every time, so a child always knows what is
+        happening, and a parent always knows when it will end.</p>
+    </div>
+    <div class="steps" style="margin-top:42px">
+      <div class="step">
+        <div class="n" aria-hidden="true"></div>
+        <h3>The story is read aloud</h3>
+        <p>One warm recorded voice, the same from the first story to the last. Short
+          sentences, simple words, and the scene drawn behind it as it is told. No
+          reading, no device voice, no robot.</p>
+      </div>
+      <div class="step">
+        <div class="n" aria-hidden="true"></div>
+        <h3>Your child joins in</h3>
+        <p>Build the ark. Find the sheep. Count the children coming to Jesus. Trace
+          the sign of the cross. The game arrives where the story needs it, and the
+          story carries on when it is done.</p>
+      </div>
+      <div class="step">
+        <div class="n" aria-hidden="true"></div>
+        <h3>Three stars, and a line to keep</h3>
+        <p>Every ending is a celebration &mdash; never a score. The card closes with
+          one sentence to remember: <em>&ldquo;Tonight, remember: God always keeps
+          His promises.&rdquo;</em></p>
+      </div>
+    </div>
+    <div style="max-width:880px;margin:46px auto 0"><div class="slab"><img src="shots/stars-800.webp" srcset="shots/stars-800.webp 800w, shots/stars-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The end-of-story celebration card reading Well done, with three gold stars and the line: Tonight, remember - God always keeps His promises" loading="lazy" decoding="async"></div></div>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">The whole book</span>
+      <h2>Twenty-three stories, from Creation to <em>your own church</em></h2>
+      <p class="lede">Old Testament and New, ending with a story about the building your
+        child sits in on a Sunday. Four are free &mdash; complete, not samples.</p>
+    </div>
+    <ul class="list"><li><span class="num">1</span>Creation</li><li><span class="num">2</span>Noah's Ark<span class="free">Free</span></li><li><span class="num">3</span>Abraham</li><li><span class="num">4</span>Joseph</li><li><span class="num">5</span>Moses</li><li><span class="num">6</span>Jericho</li><li><span class="num">7</span>David<span class="free">Free</span></li><li><span class="num">8</span>Elijah</li><li><span class="num">9</span>Jonah</li><li><span class="num">10</span>Daniel</li><li><span class="num">11</span>Esther</li><li><span class="num">12</span>Nativity<span class="free">Free</span></li><li><span class="num">13</span>Journey to Egypt</li><li><span class="num">14</span>Jesus' Baptism</li><li><span class="num">15</span>Jesus and the Children</li><li><span class="num">16</span>Miracles</li><li><span class="num">17</span>Parables</li><li><span class="num">18</span>Walking on Water</li><li><span class="num">19</span>Palm Sunday</li><li><span class="num">20</span>The Last Supper</li><li><span class="num">21</span>The Cross &amp; Resurrection</li><li><span class="num">22</span>Ascension &amp; Pentecost</li><li><span class="num">23</span>My Church<span class="free">Free</span></li></ul>
+    <p class="lede center" style="margin:26px auto 0;font-size:.95rem">
+      One payment opens the rest, for good. No subscription, no coins, nothing to buy
+      inside a story.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">The colouring corner</span>
+        <h2>Twenty-six pictures, and <em>they stay coloured</em></h2>
+        <p class="lede">Every story has its own picture to colour, plus a few extra.
+          Each child&rsquo;s work is saved under their own name and is still there
+          tomorrow &mdash; the shelf fills up with their own pictures, not blank ones.</p>
+        <p class="lede" style="margin-top:14px">Tap a pot to fill a shape, or scribble
+          with the crayon. Every shape can be coloured, however small, and nothing can
+          be spoiled.</p>
+      </div>
+      <div><div class="slab"><img src="shots/colouring-800.webp" srcset="shots/colouring-800.webp 800w, shots/colouring-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The Creation colouring picture part-coloured, with a night sky, moon and stars, a sun, green field, blue water and an orange fish, beside a rail of colour pots" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="split flip" style="margin-top:clamp(34px,5vw,64px)">
+      <div><div class="slab"><img src="shots/book-800.webp" srcset="shots/book-800.webp 800w, shots/book-1600.webp 1600w" sizes="(max-width:900px) 92vw, 540px" width="1600" height="900" alt="The colouring book shelf: arched picture plates on a cream page strewn with crayons, several already coloured in by a child" loading="lazy" decoding="async"></div></div>
+      <div>
+        <h2 style="font-size:clamp(1.4rem,2.6vw,1.8rem)">The shelf remembers</h2>
+        <p class="lede">A child opens the book and sees what they have already made.
+          For a four-year-old that is the whole reward &mdash; no points needed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="parents">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">For parents</span>
+      <h2>What you get, and what we <em>never</em> take</h2>
+      <p class="lede">Most children&rsquo;s apps answer this in a privacy policy nobody
+        reads. Here it is on the front page instead.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>Nothing leaves the device</h3>
+        <p>No accounts, no sign-in, no cloud, no analytics, no crash reporting, no
+          third-party software of any kind. The app sends nothing anywhere.</p>
+      </div>
+      <div class="card">
+        <h3>No permissions asked</h3>
+        <p>No camera, no microphone, no location, no contacts. The Android release
+          asks for nothing at all &mdash; not even internet access.</p>
+      </div>
+      <div class="card">
+        <h3>Nowhere to wander off to</h3>
+        <p>No chat, no messaging, no social features, no user content, and no links
+          out of the app. There is nowhere for a child to end up.</p>
+      </div>
+      <div class="card">
+        <h3>The purchase is behind a gate</h3>
+        <p>Settings and the one purchase sit behind a maths question a small child
+          cannot answer. No child taps their way into a payment.</p>
+      </div>
+      <div class="card">
+        <h3>Up to four children</h3>
+        <p>Each with their own name, stars and colouring, all on the one tablet.
+          Names are used on that device and nowhere else.</p>
+      </div>
+      <div class="card">
+        <h3>You can see where they are up to</h3>
+        <p>The grown-ups area shows each child&rsquo;s stars story by story &mdash;
+          not as a report card, just so you know what they have been enjoying.</p>
+      </div>
+    </div>
+    <p class="lede center" style="margin:30px auto 0">
+      Read the full <a href="privacy.html" style="color:#C9A862">Privacy Policy</a>
+      &mdash; it is short, and it says the same thing.</p>
+  </div>
+</section>
+
+<section id="questions">
+  <div class="narrow">
+    <div class="center">
+      <span class="eyebrow">Questions</span>
+      <h2>The things parents ask <em>first</em></h2>
+    </div>
+    <div class="qa"><details><summary>Does my child need to be able to read?</summary><div class="a"><p>No. Every word of every story, and every instruction in every game, is spoken aloud in a warm recorded voice. A four-year-old who cannot read a single word can play the whole book on their own.</p><p>There is no text a child has to read to play. That was a design rule from the first day, not something added later.</p></div></details><details><summary>Can my child lose, or get told they are wrong?</summary><div class="a"><p>No. There is no timer, no lives, no score counted against your child and no losing screen anywhere in the app.</p><p>A wrong tap gets a gentle hint and another go &mdash; &ldquo;Try again!&rdquo;, never &ldquo;Wrong!&rdquo; Every story ends in a celebration with three stars, however long it took to get there.</p></div></details><details><summary>What is free, and what costs money?</summary><div class="a"><p>Four complete stories are free, with their colouring pictures: <strong>Noah&rsquo;s Ark</strong>, <strong>David</strong>, the <strong>Nativity</strong> and <strong>My Church</strong>. Not demos or trailers &mdash; the whole story, every game, every recording.</p><p>One payment opens the remaining nineteen stories and the rest of the colouring book, permanently. There is no subscription, no coins, no energy bar, and nothing to buy inside a story. The price is set by the App Store and Google Play in your own currency.</p></div></details><details><summary>Are there adverts?</summary><div class="a"><p>None at all. No banners, no video adverts, no &ldquo;watch this to continue&rdquo;, no cross-promotion of other apps, and no advertising software of any kind inside the app.</p></div></details><details><summary>How do I get into the grown-ups area?</summary><div class="a"><p>Tap <em>Grown-ups</em> in the top corner of the home page and answer a simple sum. It is deliberately a reading-and-arithmetic task, so a small child does not wander into settings or a purchase by tapping around.</p></div></details><details><summary>I paid before and I am on a new device.</summary><div class="a"><p>Open the grown-ups area, answer the sum, and tap <em>Restore a purchase</em>. Use the same App Store or Google Play account you paid with.</p><p>One thing to know: stars and saved colouring are kept on the device itself, not in an account, so they do not move across with the purchase. That is the trade-off for having no accounts and collecting nothing.</p></div></details><details><summary>Does it need an internet connection?</summary><div class="a"><p>No. Every story, every recording and every picture is inside the app when you install it. The whole book plays on a plane, in the car, anywhere.</p><p>A connection is used for exactly one thing: making or restoring a purchase.</p></div></details><details><summary>Can more than one child use the same tablet?</summary><div class="a"><p>Yes &mdash; up to four, each with their own name, their own stars and their own colouring. A grown-up sets them up and switches between them.</p></div></details><details><summary>Which tradition does it follow?</summary><div class="a"><p>Scripture, told in the tradition of the <strong>Coptic Orthodox Church</strong>. That shows in the details rather than in the words: the sign of the cross goes forehead, chest, left shoulder, right shoulder; St Mary is always given her title; the church in <em>My Church</em> has an icon screen, hanging lamps and no pews.</p><p>Children of any Christian family can play it. Nothing in it is unfamiliar to another tradition &mdash; it is simply told from this one.</p></div></details><details><summary>What ages is it for?</summary><div class="a"><p>Three to seven, and it is built around four- to six-year-olds. Younger children enjoy the stories and the colouring; older ones take the games faster and start reading the names themselves.</p><p>It is designed for a tablet held sideways. It works on a phone, but a tablet is where it is meant to be.</p></div></details></div>
+    <div class="note" style="margin-top:38px">
+      <h3 class="display" style="font-size:1.15rem;margin-bottom:7px">Something not answered here?</h3>
+      <p style="color:var(--mid)">Email <a href="mailto:ramez.elias2@gmail.com">ramez.elias2@gmail.com</a>. A real
+        person reads every message, and usually replies within a few days.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="fin">
+      <span class="brand"><b class="display">Christian Buddies</b></span>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="mailto:ramez.elias2@gmail.com">Support</a></li>
+      </ul>
+    </div>
+    <p class="fine">
+      Bible Adventure Games for Kids &middot; made in Australia &middot;
+      &copy; 2026 Christian Buddies. All Scripture content follows the tradition of the
+      Coptic Orthodox Church. Apple, the App Store, Google Play and the Google Play logo
+      are trademarks of their respective owners, and this site is not endorsed by them.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
