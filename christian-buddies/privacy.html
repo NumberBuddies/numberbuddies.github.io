@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Privacy Policy &ndash; Christian Buddies</title>
-<meta name="description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising, no crash reporting, and no permissions asked. Everything stays on your device.">
+<meta name="description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising and no crash reporting. No camera, microphone or location. Everything stays on your device.">
 <meta name="theme-color" content="#B87333">
 <link rel="canonical" href="https://numberbuddies.github.io/christian-buddies/privacy.html">
 <link rel="icon" href="icon.png" sizes="512x512">
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Christian Buddies">
 <meta property="og:locale" content="en_AU">
 <meta property="og:title" content="Privacy Policy &ndash; Christian Buddies">
-<meta property="og:description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising, no crash reporting, and no permissions asked. Everything stays on your device.">
+<meta property="og:description" content="Christian Buddies collects no data at all. No accounts, no analytics, no advertising and no crash reporting. No camera, microphone or location. Everything stays on your device.">
 <meta property="og:url" content="https://numberbuddies.github.io/christian-buddies/privacy.html">
 <meta property="og:image" content="https://numberbuddies.github.io/christian-buddies/shots/menu-1600.webp">
 <meta property="og:image:width" content="1600">
@@ -208,6 +208,11 @@ footer .fin ul{margin-left:auto;display:flex;gap:18px;list-style:none;flex-wrap:
   :root{--mid:#3A2C1C}
   .list li,.card,.note{border-color:var(--bark)}
 }
+
+  .correction { margin-top: 1.4rem; padding: 0.9rem 1.1rem; border-left: 4px solid #c8a24a;
+    background: #fdf6e3; border-radius: 6px; font-size: 0.95rem; }
+  code { background: #f1efe9; padding: 0.08em 0.35em; border-radius: 4px;
+    font-size: 0.92em; word-break: break-word; }
 </style>
 
 </head>
@@ -252,14 +257,34 @@ footer .fin ul{margin-left:auto;display:flex;gap:18px;list-style:none;flex-wrap:
     <li>Usage statistics, crash reports or diagnostic information</li>
     <li>Contacts, calendars, files or anything else held on your device</li>
   </ul>
-  <p>We run no servers that receive data from this app, because the app sends none. There
-  is no account to create and nothing to sign in to.</p>
+  <p>We run no servers at all, so there is nowhere for your family&rsquo;s information to
+  be sent to us, and nothing of yours for us to hold. The one thing the app ever contacts
+  is Apple&rsquo;s or Google&rsquo;s own store, and only at the moment a grown-up taps
+  Purchase or Restore. There is no account to create and nothing to sign in to.</p>
 
   <h2>What the app asks your device for</h2>
-  <p>Nothing. The Android release declares no permissions at all &mdash; not camera, not
-  microphone, not location, and not even internet access. On iPhone and iPad the app
-  declares no privacy-sensitive data uses, so iOS never shows you a permission prompt,
-  because there is nothing to prompt about.</p>
+  <p>Not one of the permissions people worry about. The app never asks for your camera,
+  your microphone, your location, your contacts, your calendar, your photos or your
+  files, and it cannot reach any of them.</p>
+  <p>The Android release does declare five permissions, and we would rather list them
+  than leave you to find them:</p>
+  <ul>
+    <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> &mdash; so the app can
+    reach Google Play when a grown-up taps Purchase or Restore. Nothing else in the app
+    uses the network: every story, picture and recording is already on the device.</li>
+    <li><code>com.android.vending.BILLING</code> &mdash; so Google Play can take the
+    one-off payment. We never see your card.</li>
+    <li><code>BIND_JOB_SERVICE</code> and <code>DUMP</code> &mdash; declared by Google&rsquo;s
+    own Android libraries that the app is built on, not by us, and not used by anything we
+    wrote.</li>
+  </ul>
+  <p>Android never shows you a prompt for any of these: they are not the kind it asks
+  about. On iPhone and iPad the app declares no privacy-sensitive data uses at all, so
+  iOS never prompts you either.</p>
+  <p class="correction">Corrected 24 December 2026. An earlier version of this page said
+  the app declared no permissions at all, &ldquo;not even internet access&rdquo;. That was
+  wrong: a purchase cannot reach Google Play without it. The list above is taken from the
+  app bundle we actually publish.</p>
 
   <h2>What is stored on your device</h2>
   <p>So the app can remember where your children are up to, the following is saved on the
